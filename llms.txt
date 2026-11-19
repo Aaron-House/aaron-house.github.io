@@ -11,6 +11,7 @@
 - Agent Commerce Optimization: AI 에이전트가 비교와 구매를 정할 때 브랜드가 후보에 남도록 정리하는 다음 단계.
 
 ## 진입 질문 (Spoke)
+- [AI에게 일을 맡기기 시작한 소비자, 기업은 준비됐는가?](https://ainnect.co.kr/blog/insights/ai-agent-consumer-ready-20261119/): 2026-11-19. 발견과 선택 다음으로, AI가 구매나 예약까지 수행할 수 있는 브랜드가 경쟁의 조건이 된다.
 - [AI 답변에 우리 브랜드가 얼마나 나오는지 어떻게 측정하나요?](https://ainnect.co.kr/blog/insights/measure-ai-visibility/)
 - [ChatGPT에 우리 브랜드가 왜 안 나오나요?](https://ainnect.co.kr/blog/insights/why-brand-not-cited/)
 - [GEO 대행사·솔루션은 어떤 기준으로 골라야 하나요?](https://ainnect.co.kr/blog/insights/choose-geo-agency/)
